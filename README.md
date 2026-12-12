@@ -1,8 +1,15 @@
 # PhysVerify-Agent
-**Autonomous Symbolic & Numerical Verification Harness for Physical-Engineering's Last Exam**
+**Multi-Step Symbolic & Numerical Verification Harness for Physical-Engineering's Last Exam**
 
-## Architecture
-1. **Parameter & Unit Extraction**: Parses SI/Imperial units and physical constraints.
-2. **Dimensional Guard**: Validates unit consistency prior to numerical execution.
-3. **Deterministic Solver (`SymPy` / `SciPy` / `NumPy`)**: Offloads algebraic, structural, thermal, and circuit equations.
-4. **Boundary & Physics Critic**: Audits energy conservation and order-of-magnitude bounds.
+## Verified Engineering Domains (`harness.py`)
+1. **Structural & Civil**: Euler-Bernoulli cantilever deflection + physical deflection bound audit.
+2. **Electrical & Power**: RLC resonant frequency calculation + range verification.
+3. **Mechanical & Thermodynamics**: Carnot efficiency upper-bound guard against second-law violations.
+4. **Fluid Mechanics**: Reynolds number calculation & laminar/turbulent flow classification.
+5. **Symbolic Algebra (`SymPy`)**: Exact analytical conservation identity verification.
+
+## Quick Run
+```bash
+pip install sympy
+python harness.py
+```
